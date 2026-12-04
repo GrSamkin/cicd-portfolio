@@ -3,6 +3,7 @@ name: Deploy static site
 on:
   push:
     branches: [ main ]
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -10,7 +11,22 @@ permissions:
   id-token: write
 
 jobs:
+  lint:
+    name: Lint HTML & CSS
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Lint HTML
+        run: npx --yes htmlhint .
+
+      - name: Lint CSS
+        run: npx --yes csstree-validator style.css
+
   deploy:
+    name: Deploy to GitHub Pages
+    needs: lint
     runs-on: ubuntu-latest
     environment:
       name: github-pages
