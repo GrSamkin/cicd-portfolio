@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфолио разработчика — Проекты</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">DevPortfolio</a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="index.html" class="nav-link">Главная</a>
+        <a href="projects.html" class="nav-link active">Проекты</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero hero-compact">
+    <div class="container">
+      <span class="badge">Портфолио</span>
+      <h1>Реализованные проекты</h1>
+      <p class="subtitle">Примеры веб-приложений и настройки конвейеров непрерывной интеграции</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="grid">
+      <article class="card">
+        <span class="tag">HTML5 / CSS3</span>
+        <h3>Адаптивный сайт-портфолио</h3>
+        <p>Многостраничный статический сайт с единой сеткой оформления и семантической вёрсткой.</p>
+      </article>
+
+      <article class="card">
+        <span class="tag">GitHub Actions</span>
+        <h3>CI-валидация разметки и стилей</h3>
+        <p>Автоматический запуск линтеров перед сборкой артефакта для блокировки синтаксических ошибок.</p>
+      </article>
+
+      <article class="card">
+        <span class="tag">GitHub Pages</span>
+        <h3>Непрерывная доставка (CD)</h3>
+        <p>Автоматическое развёртывание актуальной версии проекта при каждом push в ветку <code>main</code>.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>ГУАП • Лабораторная работа по CI/CD (GitHub Actions) • 2026</p>
+    </div>
+  </footer>
+</body>
+</html>
