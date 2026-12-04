@@ -1,11 +1,60 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
- <meta charset="UTF-8">
- <title>Мой сайт</title>
- <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфолио разработчика — Главная</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
- <h1>Версия 2.0 — обновлено автоматически через GitHub Actions CI/CD</h1>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">DevPortfolio</a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="index.html" class="nav-link active">Главная</a>
+        <a href="projects.html" class="nav-link">Проекты</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <span class="badge">GitHub Actions CI/CD</span>
+      <h1>Версия 2.0 — обновлено автоматически через GitHub Actions CI/CD</h1>
+      <p class="subtitle">Многостраничный статический сайт-портфолио с общим шаблоном и автоматическим линтингом</p>
+      <a href="projects.html" class="btn">Смотреть проекты</a>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="card">
+      <h2>О проекте</h2>
+      <p>
+        Данный сайт разработан в рамках индивидуального задания лабораторной работы.
+        Все страницы используют единую шапку, навигационное меню, подвал и общую таблицу стилей.
+      </p>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h3>Линтинг HTML и CSS</h3>
+        <p>При каждом коммите код проверяется анализаторами <code>htmlhint</code> и <code>csstree-validator</code>.</p>
+      </article>
+      <article class="card">
+        <h3>Единый шаблон</h3>
+        <p>Страницы <code>index.html</code> и <code>projects.html</code> подключены к общему файлу <code>style.css</code>.</p>
+      </article>
+      <article class="card">
+        <h3>Автодеплой</h3>
+        <p>Публикация на GitHub Pages запускается автоматически только после успешной проверки кода.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>ГУАП • Лабораторная работа по CI/CD (GitHub Actions) • 2026</p>
+    </div>
+  </footer>
 </body>
 </html>
